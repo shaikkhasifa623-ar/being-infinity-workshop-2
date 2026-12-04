@@ -1,37 +1,64 @@
 h1{
-    color : red;
-    
+    color:darkolivegreen;
 }
-.card{
-    border-style : solid;
-    border-width: 2px;
-    border-color: black;
-    width: 400px;
+.card {
+    border: 2px solid black;
+    width: 300px;
     border-radius: 25px;
     overflow: hidden;
     text-align: center;
-
+    background-color: burlywood;
+    margin-top: 30px;
 }
-body{
+body {
+    background-color: rgba(230, 198, 146, 0.688);
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    height: 100vh;
-}
-.card button{
-    padding: 10px;
-    width: 70%;
-    margin-bottom: 15px;    
-    border-radius: 20px;
-
-}
-.card button:hover{
-    background-color: rgb(0, 247, 255);
-    
+    min-height: 100vh;
+    margin: 0;
 }
 .card img{
+    width:300px;
+}
+.card button{
+    padding:10px;
+    width:70%;
+    margin-bottom: 10px;
+    border-style:solid;
+    border-width:1.5px;
+    border-color:black;
+    border-radius: 20px;
+    background-color: rgb(179, 127, 58);
+    
+}
+.card button:hover{
+background-color: rgba(115, 64, 9, 0.688);
+}
+nav {
+    background-color: burlywood;
+    padding: 15px;
+    text-align: center;
     width: 100%;
-   
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    border: 2px solid black;
+    
+}
 
-
+nav div {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+nav a:hover {
+    background-color: rgba(115, 64, 9, 0.688);
+    color: white;
 }

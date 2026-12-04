@@ -7,15 +7,23 @@
     <title>HTML</title>
 </head>
 <body>
-    <script src="index.js"></script>
+    <nav>
+    <div>
+        <a href="manage-users.html" target="_blank">Manage-Users</a>
+        <a href="ask-gemini.html" target= "_blank">Ask-Gemini</a>
+        <a href="codeforces-stats.html" target="_blank">Code-Forces</a>
+        <a href="leetcode-stats.html" target="_blank">LeetCode</a>
+        <a href="quip-posts.html" target="_blank">Quip-Posts</a>
+    </div>
+   </nav>
     <div class = "card">
         <img src = "john.png" alt = "User Image" id="user-image">
-        <h3 id="user-name">John Doe</h3>
-        <p id="user-gender">Male</p>
-        <button onclick="toggleUser()">Toggle user</button>
+        <h3 id="user-name"><b>John Doe</b></h3>
+        <p id="user-gender"><b>Male</b></p>
+        <button onclick="toggleUser()"><b>Toggle user</b></button>
         <br>
-        <button onclick="randomUser()">Random user</button>
+        <button onclick="randomUser()"><b>Random user</b></button>
     </div>
-
+    <script src="index.js"></script>
 </body>
 </html>
